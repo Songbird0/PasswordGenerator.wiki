@@ -12,4 +12,4 @@
 - Renforcer les mots de passe générés (ajout de caractères spéciaux)
 - Possibilité de générer au-de-là de 15 caractères (pour les sites qui autorisent au-de-là)
 - Limiter le nombre d'occurrences identiques
-- ...
+- Création d'un système de cookies
